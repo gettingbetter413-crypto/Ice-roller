@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glacier Ice Roller</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8ff;
+            color: #333;
+        }
+        header {
+            background-color: #00bfff;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+        }
+        .product {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+        .product img {
+            max-width: 300px;
+            border-radius: 10px;
+        }
+        .product-info {
+            max-width: 500px;
+        }
+        .price {
+            color: green;
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        .buy-btn {
+            background-color: #ff4500;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        .buy-btn:hover {
+            background-color: #e03e00;
+        }
+        footer {
+            background-color: #00bfff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+        .note {
+            color: red;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Glacier Ice Roller</h1>
+        <p>Stay Cool. Feel Fresh. No Returns.</p>
+    </header>
+
+    <div class="container">
+        <div class="product">
+            <img src="https://example.com/ice-roller.jpg" alt="Ice Roller">
+            <div class="product-info">
+                <h2>Premium Ice Roller</h2>
+                <p>Revitalize your skin and reduce puffiness instantly with our Glacier Ice Roller. Easy to use, refreshing, and perfect for all skin types.</p>
+                <div class="price">₹66</div>
+                <button class="buy-btn" onclick="alert('Thank you for your purchase! No returns allowed.')">Buy Now</button>
+                <div class="note">* No Returns Allowed</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Glacier Ice Roller. All Rights Reserved.
+    </footer>
+</body>
+</html>
